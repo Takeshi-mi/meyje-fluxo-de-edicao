@@ -1,0 +1,13 @@
+{
+  "name": "meyje-fluxo-de-edicao",
+  "owner": {
+    "name": "MEYJE"
+  },
+  "plugins": [
+    {
+      "name": "fluxo-de-edicao",
+      "source": "./",
+      "description": "Monta o seu fluxo de edição de vídeo com o Claude Code. Edição MEYJE, com trilha para evento gravado no celular e Shotcut."
+    }
+  ]
+}
