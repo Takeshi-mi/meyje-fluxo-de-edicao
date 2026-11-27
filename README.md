@@ -64,7 +64,7 @@ Dá para parar e continuar depois: ela anota onde parou.
 O `/fluxo-de-edicao` monta o fluxo; quem edita é a **skill mestra** que você nomeou (ex.: `/editar`). Abra o Claude Code na pasta do vídeo, digite a skill mestra e ela te guia uma etapa por vez.
 
 ## Um fluxo pronto, de exemplo
-O [meyje-editor-com-ia](https://github.com/Takeshi-mi/meyje-editor-com-ia) é o fluxo que esta skill montou para os eventos da MEYJE: 10 skills (`/editar` e as etapas `edit-*`), o perfil de estilo e os scripts do Shotcut. Serve para ver como fica o resultado.
+O [fluxo-de-edicao-com-ia-meyje](https://github.com/Takeshi-mi/fluxo-de-edicao-com-ia-meyje) é o fluxo que esta skill montou para os eventos da MEYJE: 10 skills (`/editar` e as etapas `edit-*`), o perfil de estilo e os scripts do Shotcut. Serve para ver como fica o resultado.
 
 ## O que tem aqui
 | Pasta | O que tem |
