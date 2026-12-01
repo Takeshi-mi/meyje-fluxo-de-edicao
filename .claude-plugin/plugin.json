@@ -1,6 +1,5 @@
 {
   "name": "fluxo-de-edicao",
-  "version": "1.0.0",
   "description": "Monta o seu fluxo de edição de vídeo com o Claude Code, passo a passo: entrevista, referências, plano e as skills de cada etapa. Edição MEYJE, com trilha pronta para evento gravado no celular e revisão no Shotcut (grátis). Baseada em fluxo-de-edicao, de Lucas Leite.",
   "author": {
     "name": "MEYJE"
@@ -8,5 +7,13 @@
   "homepage": "https://github.com/Takeshi-mi/meyje-fluxo-de-edicao",
   "repository": "https://github.com/Takeshi-mi/meyje-fluxo-de-edicao",
   "license": "MIT",
-  "keywords": ["edicao-de-video", "reels", "youtube", "shotcut", "whisperx", "hyperframes", "meyje"]
+  "keywords": [
+    "edicao-de-video",
+    "reels",
+    "youtube",
+    "shotcut",
+    "whisperx",
+    "hyperframes",
+    "meyje"
+  ]
 }

@@ -26,30 +26,45 @@ O fluxo de 8 etapas da original (apresentador para a câmera, animações, revis
 
 ## Como instalar
 
-**O jeito mais fácil:** abra o Claude Code e cole:
+Instale por um dos dois caminhos abaixo. Os dois sabem buscar as versões novas da skill.
 
-```
-Instala esta skill para mim: https://github.com/Takeshi-mi/meyje-fluxo-de-edicao (a skill está na pasta skills/fluxo-de-edicao)
-```
-
-**Como plugin do Claude Code:**
+**A. Plugin do Claude Code (recomendado):** dentro do Claude Code, digite:
 
 ```
 /plugin marketplace add Takeshi-mi/meyje-fluxo-de-edicao
 /plugin install fluxo-de-edicao@meyje-fluxo-de-edicao
 ```
 
-**Pelo terminal:**
+Pelo plugin, o comando fica `/fluxo-de-edicao:fluxo-de-edicao` (o Claude Code põe o nome do plugin na frente). Pedir "monta meu fluxo de edição" também funciona.
+
+**B. CLI `skills`:** serve para o Claude Code e para outros agentes que leem `SKILL.md`. No terminal:
 
 ```bash
-git clone https://github.com/Takeshi-mi/meyje-fluxo-de-edicao
-cp -r meyje-fluxo-de-edicao/skills/fluxo-de-edicao ~/.claude/skills/
+npx skills add Takeshi-mi/meyje-fluxo-de-edicao -g
 ```
 
-Se você já tem a original do Lucas Leite em `~/.claude/skills/fluxo-de-edicao`, esta edição substitui a pasta: as duas têm o mesmo nome.
+O comando fica `/fluxo-de-edicao`.
+
+**Cópia manual (sem atualização):** copiar a pasta `skills/fluxo-de-edicao` para `~/.claude/skills/`, ou pedir ao Claude Code "instala esta skill para mim". Funciona, mas a cópia não se atualiza: para receber as melhorias, é preciso copiar de novo.
+
+Se você já tem a original do Lucas Leite em `~/.claude/skills/fluxo-de-edicao`, apague essa pasta antes de instalar pelo caminho B: as duas têm o mesmo nome.
+
+## Como atualizar
+
+| Instalou por | Para atualizar |
+| --- | --- |
+| A. Plugin | No terminal: `claude plugin marketplace update meyje-fluxo-de-edicao` e depois `claude plugin update fluxo-de-edicao@meyje-fluxo-de-edicao`. Reinicie o Claude Code para valer. |
+| B. CLI `skills` | `npx skills update` |
+| Cópia manual | Copie a pasta de novo |
+
+Para o plugin se atualizar sozinho: `/plugin` > **Marketplaces** > `meyje-fluxo-de-edicao` > ligue a atualização automática. Ela vem desligada para catálogos que não são da Anthropic.
+
+O que mudou em cada versão está no [`CHANGELOG.md`](CHANGELOG.md).
+
+**Atualizar não apaga o seu fluxo.** As skills que esta skill monta para você ficam em `~/.claude/skills/` (por exemplo, `/editar`), fora da pasta do plugin. O que a atualização substitui é só a própria `fluxo-de-edicao`. Por isso, não edite os arquivos dentro da pasta instalada: a próxima atualização desfaz a mudança. Para mudar a skill, veja "Como contribuir".
 
 ## Como usar
-No Claude Code, digite `/fluxo-de-edicao` (ou peça "monta meu fluxo de edição"). Ela te guia:
+No Claude Code, digite `/fluxo-de-edicao:fluxo-de-edicao` se instalou pelo plugin, ou `/fluxo-de-edicao` se instalou pela CLI (ou peça "monta meu fluxo de edição"). Ela te guia:
 
 1. **Ambiente:** confere o que já está instalado.
 2. **Entrevista:** como você grava (câmera ou celular, evento ou estúdio), formato, programa de revisão (Premiere, Shotcut ou nenhum), transcrição, animação, câmera e som.
@@ -75,6 +90,14 @@ O [fluxo-de-edicao-com-ia-meyje](https://github.com/Takeshi-mi/fluxo-de-edicao-c
 | `.claude-plugin/` | O manifesto do plugin e o catálogo para instalar pelo `/plugin` |
 
 Tudo em texto. Leia, mude, adapte.
+
+## Como contribuir
+
+- **Achou um erro ou tem uma sugestão:** abra uma [issue](https://github.com/Takeshi-mi/meyje-fluxo-de-edicao/issues).
+- **Quer mudar a skill:** faça um fork, altere em `skills/fluxo-de-edicao/` e abra um pull request. Descreva o que mudou e em que tipo de vídeo você testou.
+- **Quer uma versão só sua:** faça um fork e instale a partir dele (`/plugin marketplace add <seu-usuario>/meyje-fluxo-de-edicao`). Para trazer as melhorias daqui depois, use "Sync fork" no GitHub.
+
+Toda mudança que chega na branch `main` vira atualização para quem instalou pelo plugin ou pela CLI.
 
 ## Créditos e licença
 - Skill original: [fluxo-de-edicao](https://github.com/LeiteZ/fluxo-de-edicao), de Lucas Leite, licença MIT. Esta edição parte do commit `703561d` (04/11/2026).

@@ -3,6 +3,9 @@
   "owner": {
     "name": "MEYJE"
   },
+  "metadata": {
+    "description": "Catálogo da MEYJE com a skill fluxo-de-edicao, que monta o seu fluxo de edição de vídeo com o Claude Code."
+  },
   "plugins": [
     {
       "name": "fluxo-de-edicao",
